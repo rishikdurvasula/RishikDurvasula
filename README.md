@@ -45,6 +45,10 @@ Backend Director @ AgeWell Bruins
 🧠 Lead backend development for tech solutions supporting older adults
 📈 Managed 100+ GitHub workflows with CI pipelines and robust APIs
 
+Software Engineering Intern @ SNAP Life Sciences
+⚡ Cut ML deployment time by ~40% by automating AWS SageMaker, Lambda, and Bedrock pipelines
+📊 Boosted classification accuracy by ~20% with a distributed ETL pipeline (AWS Glue, SQL, multithreaded Python) processing 10K+ FDA/RxClass records weekly, enabling near-real-time data access across teams
+
 ## Publication
 [Research Paper on Customer Segmentation](https://medium.com/@vklotzma/analyzing-customer-segmentation-using-k-means-algorithm-and-principal-component-analysis-rishik-1320ba095dd5)
 
