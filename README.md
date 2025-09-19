@@ -27,8 +27,8 @@ A SwiftUI-based social networking app for foodies, backed by Node.js, Express, a
 🔸 Neural Imaging Analysis at Golshani Lab:
 Deploying deep learning models (Cellpose, CNNs) for neuron detection, enabling high-precision research in brain science.
 
-🔸 AI Grocery Assistant:
-Creating a tool to better assist college students to optimize grocery shopping
+🔸 Safety-first multimodal agent:
+Can watch videos, extract context, and answer user questions in real time
 
 
 ## 📜 Experience & Research**
